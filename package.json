@@ -1,0 +1,16 @@
+{
+  "name": "nodejs-assignment2",
+  "version": "1.0.0",
+  "description": "NodeJS Assignment 2 Webserver",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "start1": "node exercise1.js",
+    "start2": "node exercise2.js",
+    "start3": "node exercise3.js",
+    "start4": "node exercise4.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
